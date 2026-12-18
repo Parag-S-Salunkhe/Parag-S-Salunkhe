@@ -1,27 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="430" viewBox="0 0 840 430" role="img" aria-label="Claude Code usage: 743 sessions, 35508 tool calls, 126 active days">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="430" viewBox="0 0 840 430" role="img" aria-label="Claude Code usage: 749 sessions, 36044 tool calls, 127 active days">
 <rect x="0.5" y="0.5" width="839" height="429" rx="12" fill="#ffffff" stroke="#d0d7de"/>
 <g transform="translate(32,38)"><path d="M0 -11 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z" fill="#d4a72c"><animateTransform attributeName="transform" type="rotate" values="0;90" dur="3.2s" fill="freeze"/></path></g>
 <text x="50" y="44" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#1f2328">Claude Code usage</text>
-<text x="816" y="44" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#656d76">12 May 2026 → 16 Dec 2026</text>
+<text x="816" y="44" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#656d76">12 May 2026 → 17 Dec 2026</text>
 <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.047;0.187;1" dur="3.2s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 6;0 6;0 0;0 0" keyTimes="0;0.047;0.187;1" dur="3.2s" fill="freeze"/>
 <rect x="24.0" y="62" width="148.8" height="72" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
-<text x="38.0" y="103" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#1f2328">743</text>
+<text x="38.0" y="103" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#1f2328">749</text>
 <text x="38.0" y="122" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#656d76">Sessions</text></g>
 <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.084;0.225;1" dur="3.2s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 6;0 6;0 0;0 0" keyTimes="0;0.084;0.225;1" dur="3.2s" fill="freeze"/>
 <rect x="184.8" y="62" width="148.8" height="72" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
-<text x="198.8" y="103" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#1f2328">35,508</text>
+<text x="198.8" y="103" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#1f2328">36,044</text>
 <text x="198.8" y="122" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#656d76">Tool calls</text></g>
 <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.122;0.263;1" dur="3.2s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 6;0 6;0 0;0 0" keyTimes="0;0.122;0.263;1" dur="3.2s" fill="freeze"/>
 <rect x="345.6" y="62" width="148.8" height="72" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
-<text x="359.6" y="103" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#1f2328">126</text>
+<text x="359.6" y="103" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#1f2328">127</text>
 <text x="359.6" y="122" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#656d76">Active days</text></g>
 <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.159;0.300;1" dur="3.2s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 6;0 6;0 0;0 0" keyTimes="0;0.159;0.300;1" dur="3.2s" fill="freeze"/>
 <rect x="506.4" y="62" width="148.8" height="72" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
-<text x="520.4" y="103" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#1f2328">3</text>
+<text x="520.4" y="103" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#1f2328">4</text>
 <text x="520.4" y="122" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#656d76">Day streak · best 19</text></g>
 <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.197;0.338;1" dur="3.2s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 6;0 6;0 0;0 0" keyTimes="0;0.197;0.338;1" dur="3.2s" fill="freeze"/>
 <rect x="667.2" y="62" width="148.8" height="72" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
-<text x="681.2" y="103" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#1f2328">26</text>
+<text x="681.2" y="103" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#1f2328">27</text>
 <text x="681.2" y="122" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#656d76">Skills built</text></g>
 <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.250;0.391;1" dur="3.2s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 6;0 6;0 0;0 0" keyTimes="0;0.250;0.391;1" dur="3.2s" fill="freeze"/>
 <rect x="24.0" y="146" width="189.0" height="44" rx="8" fill="none" stroke="#d0d7de" stroke-dasharray="3 3"/>
@@ -30,7 +30,7 @@
 <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.281;0.422;1" dur="3.2s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 6;0 6;0 0;0 0" keyTimes="0;0.281;0.422;1" dur="3.2s" fill="freeze"/>
 <rect x="225.0" y="146" width="189.0" height="44" rx="8" fill="none" stroke="#d0d7de" stroke-dasharray="3 3"/>
 <text x="237.0" y="164" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#656d76">Per active day</text>
-<text x="237.0" y="181" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#1f2328">282 tool calls</text></g>
+<text x="237.0" y="181" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#1f2328">284 tool calls</text></g>
 <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.312;0.453;1" dur="3.2s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 6;0 6;0 0;0 0" keyTimes="0;0.312;0.453;1" dur="3.2s" fill="freeze"/>
 <rect x="426.0" y="146" width="189.0" height="44" rx="8" fill="none" stroke="#d0d7de" stroke-dasharray="3 3"/>
 <text x="438.0" y="164" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#656d76">Busiest weekday</text>
@@ -38,7 +38,7 @@
 <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.344;0.484;1" dur="3.2s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 6;0 6;0 0;0 0" keyTimes="0;0.344;0.484;1" dur="3.2s" fill="freeze"/>
 <rect x="627.0" y="146" width="189.0" height="44" rx="8" fill="none" stroke="#d0d7de" stroke-dasharray="3 3"/>
 <text x="639.0" y="164" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#656d76">Generated</text>
-<text x="639.0" y="181" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#1f2328">64.5M tokens</text></g>
+<text x="639.0" y="181" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#1f2328">64.9M tokens</text></g>
 <text x="24" y="222" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#656d76">Activity · last 26 weeks</text>
 <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.344;0.438;1" dur="3.2s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 0;0 0" keyTimes="0;0.344;0.438;1" dur="3.2s" fill="freeze"/>
 <rect x="24" y="236" width="12" height="12" rx="2.5" fill="#c6e9cf"><title>Mon 22 Jun: 2 tool calls</title></rect>
@@ -174,7 +174,7 @@
 <rect x="234" y="251" width="12" height="12" rx="2.5" fill="#c6e9cf"><title>Tue 29 Sep: 15 tool calls</title></rect>
 <rect x="234" y="266" width="12" height="12" rx="2.5" fill="#3fb950"><title>Wed 30 Sep: 295 tool calls</title></rect>
 <rect x="234" y="281" width="12" height="12" rx="2.5" fill="#8fd19e"><title>Thu 01 Oct: 75 tool calls</title></rect>
-<rect x="234" y="296" width="12" height="12" rx="2.5" fill="#3fb950"><title>Fri 02 Oct: 147 tool calls</title></rect>
+<rect x="234" y="296" width="12" height="12" rx="2.5" fill="#8fd19e"><title>Fri 02 Oct: 147 tool calls</title></rect>
 <rect x="234" y="311" width="12" height="12" rx="2.5" fill="#8fd19e"><title>Sat 03 Oct: 136 tool calls</title></rect>
 <rect x="234" y="326" width="12" height="12" rx="2.5" fill="#ebedf0"><title>Sun 04 Oct: 0 tool calls</title></rect>
 </g>
@@ -265,7 +265,7 @@
 <rect x="384" y="236" width="12" height="12" rx="2.5" fill="#1a7f37"><title>Mon 07 Dec: 770 tool calls</title></rect>
 <rect x="384" y="251" width="12" height="12" rx="2.5" fill="#1a7f37"><title>Tue 08 Dec: 697 tool calls</title></rect>
 <rect x="384" y="266" width="12" height="12" rx="2.5" fill="#3fb950"><title>Wed 09 Dec: 406 tool calls</title></rect>
-<rect x="384" y="281" width="12" height="12" rx="2.5" fill="#1a7f37"><title>Thu 10 Dec: 496 tool calls</title></rect>
+<rect x="384" y="281" width="12" height="12" rx="2.5" fill="#3fb950"><title>Thu 10 Dec: 496 tool calls</title></rect>
 <rect x="384" y="296" width="12" height="12" rx="2.5" fill="#1a7f37"><title>Fri 11 Dec: 504 tool calls</title></rect>
 <rect x="384" y="311" width="12" height="12" rx="2.5" fill="#1a7f37"><title>Sat 12 Dec: 557 tool calls</title></rect>
 <rect x="384" y="326" width="12" height="12" rx="2.5" fill="#ebedf0"><title>Sun 13 Dec: 0 tool calls</title></rect>
@@ -275,6 +275,7 @@
 <rect x="399" y="236" width="12" height="12" rx="2.5" fill="#1a7f37"><title>Mon 14 Dec: 966 tool calls</title></rect>
 <rect x="399" y="251" width="12" height="12" rx="2.5" fill="#1a7f37"><title>Tue 15 Dec: 1107 tool calls</title></rect>
 <rect x="399" y="266" width="12" height="12" rx="2.5" fill="#1a7f37"><title>Wed 16 Dec: 545 tool calls</title></rect>
+<rect x="399" y="281" width="12" height="12" rx="2.5" fill="#1a7f37"><title>Thu 17 Dec: 536 tool calls</title></rect>
 </g>
 <text x="280" y="222" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#656d76">less</text>
 <rect x="306" y="213" width="10" height="10" rx="2" fill="#ebedf0"/>
@@ -286,8 +287,8 @@
 <text x="470" y="222" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#656d76">Model mix · share of generated tokens</text>
 <rect x="470" y="236" width="346" height="12" rx="6" fill="#eaeef2"/>
 <clipPath id="bar"><rect x="470" y="236" width="346" height="12" rx="6"><animate attributeName="width" values="0;0;346;346" keyTimes="0;0.312;0.594;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/></rect></clipPath><g clip-path="url(#bar)">
-<rect x="470.0" y="236" width="256.4" height="12" fill="#d4a72c"/>
-<rect x="726.4" y="236" width="86.5" height="12" fill="#3fb950"/>
+<rect x="470.0" y="236" width="256.9" height="12" fill="#d4a72c"/>
+<rect x="726.9" y="236" width="86.0" height="12" fill="#3fb950"/>
 <rect x="812.9" y="236" width="1.7" height="12" fill="#8fae7e"/>
 <rect x="814.6" y="236" width="1.4" height="12" fill="#8b949e"/>
 </g>
@@ -297,7 +298,7 @@
 <text x="606" y="269" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#1f2328">Sonnet <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#656d76">25%</tspan></text></g>
 <g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.469;0.609;1" dur="3.2s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 6;0 6;0 0;0 0" keyTimes="0;0.469;0.609;1" dur="3.2s" fill="freeze"/><circle cx="715" cy="265" r="5" fill="#8fae7e"/>
 <text x="726" y="269" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#1f2328">Haiku <tspan font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#656d76">1%</tspan></text></g>
-<text x="470" y="308" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#656d76">When I start sessions · 743 sessions over 126 days</text>
+<text x="470" y="308" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#656d76">When I start sessions · 749 sessions over 127 days</text>
 <rect x="471.5" y="374.7" width="11.4" height="9.3" rx="2" fill="#3fb950"><title>12am–1am: 34 sessions</title><animate attributeName="height" values="0;0;9.3;9.3" keyTimes="0;0.500;0.688;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/><animate attributeName="y" values="384;384;374.7;374.7" keyTimes="0;0.500;0.688;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/></rect>
 <rect x="485.9" y="381.5" width="11.4" height="2.5" rx="2" fill="#3fb950"><title>1am–2am: 9 sessions</title><animate attributeName="height" values="0;0;2.5;2.5" keyTimes="0;0.509;0.697;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/><animate attributeName="y" values="384;384;381.5;381.5" keyTimes="0;0.509;0.697;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/></rect>
 <rect x="500.3" y="381.0" width="11.4" height="3.0" rx="2" fill="#3fb950"><title>2am–3am: 11 sessions</title><animate attributeName="height" values="0;0;3.0;3.0" keyTimes="0;0.519;0.706;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/><animate attributeName="y" values="384;384;381.0;381.0" keyTimes="0;0.519;0.706;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/></rect>
@@ -312,16 +313,16 @@
 <rect x="630.1" y="382.0" width="11.4" height="2.0" rx="2" fill="#3fb950"><title>11am–12pm: 3 sessions</title><animate attributeName="height" values="0;0;2.0;2.0" keyTimes="0;0.603;0.791;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/><animate attributeName="y" values="384;384;382.0;382.0" keyTimes="0;0.603;0.791;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/></rect>
 <rect x="644.5" y="382.0" width="11.4" height="2.0" rx="2" fill="#3fb950"><title>12pm–1pm: 7 sessions</title><animate attributeName="height" values="0;0;2.0;2.0" keyTimes="0;0.612;0.800;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/><animate attributeName="y" values="384;384;382.0;382.0" keyTimes="0;0.612;0.800;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/></rect>
 <rect x="658.9" y="368.3" width="11.4" height="15.7" rx="2" fill="#3fb950"><title>1pm–2pm: 57 sessions</title><animate attributeName="height" values="0;0;15.7;15.7" keyTimes="0;0.622;0.809;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/><animate attributeName="y" values="384;384;368.3;368.3" keyTimes="0;0.622;0.809;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/></rect>
-<rect x="673.3" y="334.6" width="11.4" height="49.4" rx="2" fill="#3fb950"><title>2pm–3pm: 180 sessions</title><animate attributeName="height" values="0;0;49.4;49.4" keyTimes="0;0.631;0.819;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/><animate attributeName="y" values="384;384;334.6;334.6" keyTimes="0;0.631;0.819;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/></rect>
+<rect x="673.3" y="334.3" width="11.4" height="49.7" rx="2" fill="#3fb950"><title>2pm–3pm: 181 sessions</title><animate attributeName="height" values="0;0;49.7;49.7" keyTimes="0;0.631;0.819;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/><animate attributeName="y" values="384;384;334.3;334.3" keyTimes="0;0.631;0.819;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/></rect>
 <rect x="687.8" y="381.8" width="11.4" height="2.2" rx="2" fill="#3fb950"><title>3pm–4pm: 8 sessions</title><animate attributeName="height" values="0;0;2.2;2.2" keyTimes="0;0.641;0.828;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/><animate attributeName="y" values="384;384;381.8;381.8" keyTimes="0;0.641;0.828;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/></rect>
-<rect x="702.2" y="376.9" width="11.4" height="7.1" rx="2" fill="#3fb950"><title>4pm–5pm: 26 sessions</title><animate attributeName="height" values="0;0;7.1;7.1" keyTimes="0;0.650;0.838;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/><animate attributeName="y" values="384;384;376.9;376.9" keyTimes="0;0.650;0.838;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/></rect>
+<rect x="702.2" y="376.6" width="11.4" height="7.4" rx="2" fill="#3fb950"><title>4pm–5pm: 27 sessions</title><animate attributeName="height" values="0;0;7.4;7.4" keyTimes="0;0.650;0.838;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/><animate attributeName="y" values="384;384;376.6;376.6" keyTimes="0;0.650;0.838;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/></rect>
 <rect x="716.6" y="379.6" width="11.4" height="4.4" rx="2" fill="#3fb950"><title>5pm–6pm: 16 sessions</title><animate attributeName="height" values="0;0;4.4;4.4" keyTimes="0;0.659;0.847;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/><animate attributeName="y" values="384;384;379.6;379.6" keyTimes="0;0.659;0.847;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/></rect>
-<rect x="731.0" y="377.1" width="11.4" height="6.9" rx="2" fill="#3fb950"><title>6pm–7pm: 25 sessions</title><animate attributeName="height" values="0;0;6.9;6.9" keyTimes="0;0.669;0.856;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/><animate attributeName="y" values="384;384;377.1;377.1" keyTimes="0;0.669;0.856;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/></rect>
+<rect x="731.0" y="376.9" width="11.4" height="7.1" rx="2" fill="#3fb950"><title>6pm–7pm: 26 sessions</title><animate attributeName="height" values="0;0;7.1;7.1" keyTimes="0;0.669;0.856;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/><animate attributeName="y" values="384;384;376.9;376.9" keyTimes="0;0.669;0.856;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/></rect>
 <rect x="745.4" y="358.5" width="11.4" height="25.5" rx="2" fill="#3fb950"><title>7pm–8pm: 93 sessions</title><animate attributeName="height" values="0;0;25.5;25.5" keyTimes="0;0.678;0.866;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/><animate attributeName="y" values="384;384;358.5;358.5" keyTimes="0;0.678;0.866;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/></rect>
 <rect x="759.8" y="376.9" width="11.4" height="7.1" rx="2" fill="#3fb950"><title>8pm–9pm: 26 sessions</title><animate attributeName="height" values="0;0;7.1;7.1" keyTimes="0;0.688;0.875;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/><animate attributeName="y" values="384;384;376.9;376.9" keyTimes="0;0.688;0.875;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/></rect>
 <rect x="774.2" y="382.0" width="11.4" height="2.0" rx="2" fill="#3fb950"><title>9pm–10pm: 2 sessions</title><animate attributeName="height" values="0;0;2.0;2.0" keyTimes="0;0.697;0.884;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/><animate attributeName="y" values="384;384;382.0;382.0" keyTimes="0;0.697;0.884;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/></rect>
-<rect x="788.7" y="380.2" width="11.4" height="3.8" rx="2" fill="#3fb950"><title>10pm–11pm: 14 sessions</title><animate attributeName="height" values="0;0;3.8;3.8" keyTimes="0;0.706;0.894;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/><animate attributeName="y" values="384;384;380.2;380.2" keyTimes="0;0.706;0.894;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/></rect>
-<rect x="803.1" y="381.5" width="11.4" height="2.5" rx="2" fill="#3fb950"><title>11pm–12am: 9 sessions</title><animate attributeName="height" values="0;0;2.5;2.5" keyTimes="0;0.716;0.903;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/><animate attributeName="y" values="384;384;381.5;381.5" keyTimes="0;0.716;0.903;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/></rect>
+<rect x="788.7" y="379.9" width="11.4" height="4.1" rx="2" fill="#3fb950"><title>10pm–11pm: 15 sessions</title><animate attributeName="height" values="0;0;4.1;4.1" keyTimes="0;0.706;0.894;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/><animate attributeName="y" values="384;384;379.9;379.9" keyTimes="0;0.706;0.894;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/></rect>
+<rect x="803.1" y="381.0" width="11.4" height="3.0" rx="2" fill="#3fb950"><title>11pm–12am: 11 sessions</title><animate attributeName="height" values="0;0;3.0;3.0" keyTimes="0;0.716;0.903;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/><animate attributeName="y" values="384;384;381.0;381.0" keyTimes="0;0.716;0.903;1" dur="3.2s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1;0 0 1 1"/></rect>
 <text x="471.5" y="398" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#656d76">12am</text>
 <text x="558.0" y="398" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#656d76">6am</text>
 <text x="644.5" y="398" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#656d76">12pm</text>
