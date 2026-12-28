@@ -23,7 +23,7 @@ flowchart LR
 - **Failed setup tasks get a targeted rerun** of just the failing part, with known fixes for the usual suspects.
 - **Living runbooks.** Every onboarding adds what it taught us, dated and verified, so the next one is faster.
 
-**Results:** new phones go live on launch day, and a repeat onboarding is mostly checking, not remembering.
+**Results:** new phones are set up the day they arrive, and a repeat onboarding is mostly checking, not remembering.
 
 **Built with:** Claude Code skills, CI (Jenkins + GitHub Actions), Python wrappers, macOS + Ubuntu.
 

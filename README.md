@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/whoami.svg" alt="neofetch: Parag Salunkhe. Role: datacentre and cloud ops engineer. Racks: iPhones, Android, Mac minis, GPU servers. Cloud: AWS Solutions Architect, Kubernetes, GitOps. AI: Claude Code every day, 20+ skills built. Now: self-checking runbooks, website v2. Off: supper clubs, movie nights, cooking." width="100%" />
+  <img src="assets/whoami.svg" alt="neofetch: Parag Salunkhe. Role: datacentre and cloud ops engineer. Racks: iPhones, Android, Mac minis, GPU servers. Cloud: AWS projects, Kubernetes, GitOps. AI: Claude Code every day, 20+ skills built. Now: self-checking runbooks, website v2. Off: supper clubs, movie nights, cooking." width="100%" />
 </p>
 
 ## 🤖 Claude Code, by the numbers
